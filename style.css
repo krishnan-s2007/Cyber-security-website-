@@ -1,0 +1,8 @@
+:root{color-scheme:light dark}
+body{margin:0;font:1rem/1.6 system-ui,sans-serif}
+header{background:#12355b;color:#fff;padding:2rem 1rem}
+header>*,main{max-width:36rem;margin-inline:auto}
+main{padding:1rem}
+.call{display:block;background:#ffd23f;color:#12355b;padding:.8rem;font-weight:700}
+textarea{width:100%;box-sizing:border-box;font:inherit}
+button{font:inherit;padding:.6rem 1rem;margin-top:.5rem}
